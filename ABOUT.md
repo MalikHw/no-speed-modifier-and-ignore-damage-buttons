@@ -1,0 +1,1 @@
+**BAsically disables two features by robtop that are useless which are the builtin Noclip and Speedhack, since we are all used to Mod Menus/Megahack anyways.**
