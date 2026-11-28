@@ -1,0 +1,19 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "win": "2.2091",
+        "mac": "2.2091",
+        "android": "2.2091"
+    },
+    "version": "1.0.0",
+    "id": "GEODE-AUTHOR-NAME.GEODE-PROJECT-NAME",
+    "name": "GEODE-PROJECT-NAME",
+    "developer": "GEODE-AUTHOR-NAME",
+    "description": "desc.",
+    "tags": ["offline", "utility"],
+    "links": {
+        "source": "https://github.com/GEODE-AUTHOR-NAME/GEODE-PROJECT-NAME",
+        "community": "https://discord.gg/G9bZ92eg2n"
+    },
+    "settings": {}
+}
