@@ -12,8 +12,7 @@ jobs:
         - target: win
         - target: mac
         - target: ios
-        - target: macm1
-        - target: macintel
+        - target: mac
         - target: android32
         - target: android64
 

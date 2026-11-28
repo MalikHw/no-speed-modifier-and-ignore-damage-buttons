@@ -9,8 +9,8 @@ class $modify(PauseLayer) {
 
         if (!Mod::get()->getSettingValue<bool>("enabled")) return;
 
-        this->getChildByID("left-button-menu")->getChildByID("ignore-damage-button")->setVisible(false);
-        this->getChildByID("right-button-menu")->getChildByID("speed-modifier-button")->setVisible(false);
+        this->getChildByIDRecursive("left-button-menu")->getChildByIDRecursive("ignore-damage-button")->setVisible(false);
+        this->getChildByIDRecursive("right-button-menu")->getChildByIDRecursive("speed-modifier-button")->setVisible(false);
     }
 };
 // ggs easiest
